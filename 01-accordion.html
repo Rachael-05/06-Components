@@ -38,6 +38,10 @@
         width: 700px;
         margin: 100px auto;
         background-color: aliceblue;
+
+        display: flex;
+        flex-direction:column;
+        gap: 24px;
       }
 
       .item{
@@ -53,8 +57,13 @@
       .number,.text{       
        font-size:24px;
        font-weight:500;
-       color:#087f5b;
+       /*color:#087f5b;*/
       }
+
+      .number{
+        color: #ced4da;
+      }
+
       .text {
 
       }
@@ -65,6 +74,7 @@
       }
       .hidden-box{
        grid-column:2;
+       display:none;
       }
 
       .hidden-box p{
@@ -84,13 +94,117 @@
       /*.hidden-box li{
         margin-bottom: 12px;
       }*/
+      .open {
+        border-top: 4px solid #087f5b;
+      }
+
+      /*.open .hidden-box {
+        display: block;
+      }*/
+
+      .open .number, .open .text {
+        color: #087f5b;
+      }
     </style>
   </head>
   <body>
     <div class="accordion">
       <div class="item">
       <p class="number">02</p>
+      <p class="text">Where are these chairs assembled?</p>
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke-width="1.5"
+        stroke="currentColor"
+        class="icon"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="m19.5 8.25-7.5 7.5-7.5-7.5"
+        />
+        <div class="hidden-box">
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur
+            quibusdam tempora corrupti illum, 
+          </p>
+          <ul>
+            <li>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolorum
+              asperiores omnis illo consequatur animi soluta doloribus,
+            </li>
+            <li>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic
+              maxime enim vero? Placeat consequatur possimus, d
+            </li>
+            <li>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+              Cupiditate molestiae magnam exercitationem harum ius 
+            </li>
+            <li>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi
+              laborum odio id earum sequi officia voluptate quae optio. 
+            </li>
+            <li>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nesciunt
+              corrupti reiciendis quis laborum natus est dignissimos 
+            </li>
+          </ul>
+          </div>
+        </div>
+      </svg>
+
+      <div class="item open">
+      <p class="number">02</p>
       <p class="text">how long do I have to return my chair</p>
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke-width="1.5"
+        stroke="currentColor"
+        class="icon"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="m19.5 8.25-7.5 7.5-7.5-7.5"
+        />
+        <div class="hidden-box">
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur
+            quibusdam tempora corrupti illum, 
+          </p>
+          <ul>
+            <li>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolorum
+              asperiores omnis illo consequatur animi soluta doloribus,
+            </li>
+            <li>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic
+              maxime enim vero? Placeat consequatur possimus, d
+            </li>
+            <li>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+              Cupiditate molestiae magnam exercitationem harum ius 
+            </li>
+            <li>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi
+              laborum odio id earum sequi officia voluptate quae optio. 
+            </li>
+            <li>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nesciunt
+              corrupti reiciendis quis laborum natus est dignissimos 
+            </li>
+          </ul>
+          </div>
+        </div>
+      </svg>
+      <div class="item">
+      <p class="number">02</p>
+      <p class="text">Do you ship to countries outside the EU?</p>
       <svg
         xmlns="http://www.w3.org/2000/svg"
         fill="none"
